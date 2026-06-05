@@ -1,0 +1,162 @@
+Student Report of swathi are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: swathi
+USN: 323
+Semester: 1
+Academic Performance:
+---------------------
+Subject 1 Marks: 90
+Subject 2 Marks: 9
+Subject 3 Marks: 98
+Subject 4 Marks: 98
+Subject 5 Marks: 98
+---------------------
+Total Marks Scored:393
+Total Percentage:78.6
+--------------------------------------------
+Student Report of swa are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: swa
+USN: 454
+Semester: 1
+Academic Performance:
+---------------------
+Subject 1 Marks: 90
+Subject 2 Marks: 90
+Subject 3 Marks: 98
+Subject 4 Marks: 97
+Subject 5 Marks: 98
+---------------------
+Total Marks Scored:473
+Total Percentage:94.6
+--------------------------------------------
+Student Report of swathi are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: swathi
+USN: 1CE25CS173
+Semester: 2
+Academic Performance:
+---------------------
+Subject 1 Marks: 0
+Subject 2 Marks: 2006085421
+Subject 3 Marks: 4201168
+Subject 4 Marks: 6422352
+Subject 5 Marks: 4201259
+---------------------
+Total Marks Scored:2020910200
+Total Percentage:4.04182e+008
+--------------------------------------------
+Student Report of  are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: 
+USN: 
+Semester: 17246712
+Academic Performance:
+---------------------
+Subject 1 Marks: 6422212
+Subject 2 Marks: 2006085369
+Subject 3 Marks: 17246712
+Subject 4 Marks: 6422204
+Subject 5 Marks: 2006151061
+---------------------
+Total Marks Scored:-252639738
+Total Percentage:-5.05279e+007
+--------------------------------------------
+Student Report of jh are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: jh
+USN: 9
+Semester: 0
+Academic Performance:
+---------------------
+Subject 1 Marks: 6422280
+Subject 2 Marks: 2006085421
+Subject 3 Marks: 4201168
+Subject 4 Marks: 6422352
+Subject 5 Marks: 4201259
+---------------------
+Total Marks Scored:2027332480
+Total Percentage:4.05466e+008
+--------------------------------------------
+Student Report of  are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: 
+USN: 
+Semester: 7481848
+Academic Performance:
+---------------------
+Subject 1 Marks: 6422212
+Subject 2 Marks: 2006085369
+Subject 3 Marks: 7481848
+Subject 4 Marks: 6422204
+Subject 5 Marks: 2006151061
+---------------------
+Total Marks Scored:-262404602
+Total Percentage:-5.24809e+007
+--------------------------------------------
+Student Report of swathi are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: swathi
+USN: 1CE25CS173
+Semester: 2
+Academic Performance:
+---------------------
+Subject 1 Marks: 98
+Subject 2 Marks: 90
+Subject 3 Marks: 9
+Subject 4 Marks: 98
+Subject 5 Marks: 90
+---------------------
+Total Marks Scored:385
+Total Percentage:77
+--------------------------------------------
+Student Report of SWA are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: SWA
+USN: 56
+Semester: 5
+Academic Performance:
+---------------------
+Subject 1 Marks: 34
+Subject 2 Marks: 56
+Subject 3 Marks: 76
+Subject 4 Marks: 78
+Subject 5 Marks: 45
+---------------------
+Total Marks Scored:289
+Total Percentage:57.8
+--------------------------------------------
+Student Report of SWA are as follows:
+--------------------------------------------
+Basic Details:
+--------------
+Name: SWA
+USN: 65
+Semester: 2
+Academic Performance:
+---------------------
+Subject 1 Marks: 89
+Subject 2 Marks: 9
+Subject 3 Marks: 98
+Subject 4 Marks: 9
+Subject 5 Marks: 9
+---------------------
+Total Marks Scored:214
+Total Percentage:42.8
+--------------------------------------------

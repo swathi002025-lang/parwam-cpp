@@ -1,0 +1,8 @@
+PNR       Name           Age       Seat      Status              Fare      
+---------------------------------------------------------------
+14274     varsa          18        200       Confirmed           500       
+18385     swa            18        199       Confirmed           500       
+13163     ruchi          18        198       Confirmed           500       
+26362     ms             18        197       Confirmed           500                   
+12194     keshav         20        195       Confirmed           500       
+21691     niharika       18        193       Confirmed           500       
